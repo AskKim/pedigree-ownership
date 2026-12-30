@@ -28,7 +28,7 @@ export const PLUGIN_MANIFEST: PluginPackageManifest = Object.freeze({
   hostDependencies: Object.freeze([]),
   sourceFileCount: 2,
   sourceFiles: Object.freeze([
-    'src/domain/ownershipAttribution.ts',
     'src/components/animalEditor/Ownership.tsx',
+    'src/domain/ownershipAttribution.ts',
   ]),
 });
