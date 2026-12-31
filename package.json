@@ -1,6 +1,6 @@
 {
   "name": "@askkim/pedigree-ownership",
-  "version": "0.1.0-alpha.2",
+  "version": "0.1.0-alpha.3",
   "private": false,
   "description": "Sole, co-ownership, lease, and stud-service attribution logic and editor section for The Free Pedigree Project.",
   "license": "AGPL-3.0-or-later",
@@ -25,7 +25,11 @@
       "types": "./dist/pluginManifest.d.ts",
       "import": "./dist/pluginManifest.js"
     },
-    "./source/*": "./src/plugin/*"
+    "./source/*": "./src/plugin/*",
+    "./Ownership": {
+      "types": "./src/plugin/src/components/animalEditor/Ownership.tsx",
+      "import": "./src/plugin/src/components/animalEditor/Ownership.tsx"
+    }
   },
   "files": [
     "dist",

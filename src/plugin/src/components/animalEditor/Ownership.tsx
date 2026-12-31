@@ -12,11 +12,11 @@
 
 import { useState } from 'react';
 import { isModulePanelOn } from '../../app/moduleHiderIds';
-import type { OwnershipArrangement } from '../../domain/ownershipAttribution';
+import type { OwnershipArrangement } from '@askkim/pedigree-host/ownershipAttribution';
 import {
   isValidOwnershipReturnDate,
   normalizeOwnershipArrangement,
-} from '../../domain/ownershipAttribution';
+} from '@askkim/pedigree-host/ownershipAttribution';
 
 type OwnershipInitialAnimal = {
   ownershipArrangement?: OwnershipArrangement;
