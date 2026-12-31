@@ -20,15 +20,14 @@ export interface PluginPackageManifest {
 
 export const PLUGIN_MANIFEST: PluginPackageManifest = Object.freeze({
   packageName: '@askkim/pedigree-ownership',
-  version: '0.1.0-alpha.1',
+  version: '0.1.0-alpha.2',
   moduleId: 'ownership',
   kind: 'panel',
   title: 'Pedigree Ownership Attribution Plugin',
   defaultStatus: 'hidden',
   hostDependencies: Object.freeze([]),
-  sourceFileCount: 2,
+  sourceFileCount: 1,
   sourceFiles: Object.freeze([
     'src/components/animalEditor/Ownership.tsx',
-    'src/domain/ownershipAttribution.ts',
   ]),
 });
